@@ -2,8 +2,8 @@
 
 - Paradas: só nas decisões
 - Agentes ao mesmo tempo: 1
-- Situação: esperando o usuário: retomar as correções da descrição do PR 1, depois da interrupção, e autorizar o merge
-- Próximo passo: com a resposta, implementação corrige a descrição do PR 1 (origem de P10, limite da saída interrompida e links); condução faz o merge, se autorizado
+- Situação: em andamento; merge do PR 1 não autorizado
+- Próximo passo: implementação corrige a descrição do PR 1 (origem de P10, limite da saída interrompida e links); depois, parar e esperar o usuário autorizar o merge
 
 ## Tarefas
 
@@ -21,6 +21,7 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
 | 8 | 01-dividir-conta | implementação | acrescentar dois testes de R15 | deepseek-v4.1-flash | entregue, commit 720abbf | 0 |
 | 9 | 01-dividir-conta | revisão | revisar a spec implementada | claude-opus-5-6 | aprovada em b5a8f81, relatório sem commit | 0 |
 | 10 | 01-dividir-conta | implementação | abrir o PR e fechar a spec | deepseek-v4.1-flash | PR 1 aberto e spec fechada, commits c70123d e 8b6d450; interrompida antes de corrigir a descrição | 0 |
+| 11 | 01-dividir-conta | implementação | corrigir a descrição do PR 1 | deepseek-v4.1-flash | em curso | 0 |
 
 ## Decisões do usuário
 
@@ -43,6 +44,7 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
   - P8: valores a partir de mil reais aparecem sem separador de milhar, como `R$ 1234,56`.
   - P9: total ou gorjeta com símbolo, como `R$ 100` ou `10%`, são recusados com mensagem que pede só o número.
 - 2026-12-24: aceita a recomendação de P10: `R$ 100 10 3` sem aspas, que chega como quatro valores, mostra a mensagem de uso como está no plano, sem linha extra.
+- 2026-12-24: retomar o trabalho depois da interrupção, sem fazer nenhum merge.
 
 ## Assumidas
 
