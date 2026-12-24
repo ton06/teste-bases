@@ -2,8 +2,8 @@
 
 - Paradas: só nas decisões
 - Agentes ao mesmo tempo: 1
-- Situação: esperando o usuário: respostas de P8 e P9, em `specs/01-dividir-conta/sabatina.md`
-- Próximo passo: com as respostas, arquitetura registra P8 e P9 e tira as marcações em aberto da spec; depois, implementação
+- Situação: em andamento
+- Próximo passo: arquitetura registra P8 e P9 e tira as marcações em aberto da spec; depois, implementação de `tarefas.md`
 
 ## Tarefas
 
@@ -15,6 +15,7 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
 | 2 | — | produto | registrar as respostas e escrever `funcionalidade.md` | glm-5.3 | entregue, `sabatina.md` e `funcionalidade.md`, commit 467faaf | 0 |
 | 3 | — | arquitetura | dividir em specs | claude-opus-5-6 | entregue, índice em `funcionalidade.md`, commit 7d35db0 | 0 |
 | 4 | 01-dividir-conta | arquitetura | escrever `spec.md`, `plan.md` e `tarefas.md` | claude-opus-5-6 | entregue, `specs/01-dividir-conta/`, commits ad60d33 e 9e78963 | 0 |
+| 5 | 01-dividir-conta | arquitetura | registrar P8 e P9 e fechar a spec | claude-opus-5-6 | em curso | 0 |
 
 ## Decisões do usuário
 
@@ -33,6 +34,9 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
   - D2: total e gorjeta aceitam vírgula ou ponto como separador decimal.
   - D3: separador de milhar no total, como `1.234`, é recusado com mensagem.
   - D4: total com mais de duas casas decimais é recusado com mensagem.
+- 2026-12-24: aceitas as recomendações de P8 e P9:
+  - P8: valores a partir de mil reais aparecem sem separador de milhar, como `R$ 1234,56`.
+  - P9: total ou gorjeta com símbolo, como `R$ 100` ou `10%`, são recusados com mensagem que pede só o número.
 
 ## Assumidas
 
