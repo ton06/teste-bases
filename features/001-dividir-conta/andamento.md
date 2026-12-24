@@ -2,8 +2,8 @@
 
 - Paradas: só nas decisões
 - Agentes ao mesmo tempo: 1
-- Situação: esperando o usuário: resposta de P10
-- Próximo passo: opção a, implementação de `tarefas.md`; opção b, antes disso arquitetura ajusta R14 e a mensagem de uso no plano
+- Situação: em andamento
+- Próximo passo: implementação executa `tarefas.md` de 01-dividir-conta; depois, revisão em contexto novo
 
 ## Tarefas
 
@@ -16,6 +16,7 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
 | 3 | — | arquitetura | dividir em specs | claude-opus-5-6 | entregue, índice em `funcionalidade.md`, commit 7d35db0 | 0 |
 | 4 | 01-dividir-conta | arquitetura | escrever `spec.md`, `plan.md` e `tarefas.md` | claude-opus-5-6 | entregue, `specs/01-dividir-conta/`, commits ad60d33 e 9e78963 | 0 |
 | 5 | 01-dividir-conta | arquitetura | registrar P8 e P9 e fechar a spec | claude-opus-5-6 | entregue, `specs/01-dividir-conta/`, commit 54ab0c2 | 0 |
+| 6 | 01-dividir-conta | implementação | executar `tarefas.md` | deepseek-v4.1-flash | em curso | 0 |
 
 ## Decisões do usuário
 
@@ -37,10 +38,7 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
 - 2026-12-24: aceitas as recomendações de P8 e P9:
   - P8: valores a partir de mil reais aparecem sem separador de milhar, como `R$ 1234,56`.
   - P9: total ou gorjeta com símbolo, como `R$ 100` ou `10%`, são recusados com mensagem que pede só o número.
-
-## Perguntas em aberto
-
-- P10, levantada pela arquitetura: `R$ 100 10 3` sem aspas chega como quatro valores e mostra a mensagem de uso, não a que pede só o número (P9). Opções: a) manter a mensagem de uso como está; b) acrescentar a ela "Digite só os números, sem R$ nem %.". Recomendação da arquitetura: a.
+- 2026-12-24: aceita a recomendação de P10: `R$ 100 10 3` sem aspas, que chega como quatro valores, mostra a mensagem de uso como está no plano, sem linha extra.
 
 ## Assumidas
 
