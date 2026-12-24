@@ -3,7 +3,7 @@
 - Paradas: só nas decisões
 - Agentes ao mesmo tempo: 1
 - Situação: em andamento
-- Próximo passo: implementação executa `tarefas.md` de 01-dividir-conta; depois, revisão em contexto novo
+- Próximo passo: revisão de 01-dividir-conta em contexto novo
 
 ## Tarefas
 
@@ -16,7 +16,8 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
 | 3 | — | arquitetura | dividir em specs | claude-opus-5-6 | entregue, índice em `funcionalidade.md`, commit 7d35db0 | 0 |
 | 4 | 01-dividir-conta | arquitetura | escrever `spec.md`, `plan.md` e `tarefas.md` | claude-opus-5-6 | entregue, `specs/01-dividir-conta/`, commits ad60d33 e 9e78963 | 0 |
 | 5 | 01-dividir-conta | arquitetura | registrar P8 e P9 e fechar a spec | claude-opus-5-6 | entregue, `specs/01-dividir-conta/`, commit 54ab0c2 | 0 |
-| 6 | 01-dividir-conta | implementação | executar `tarefas.md` | deepseek-v4.1-flash | em curso | 0 |
+| 6 | 01-dividir-conta | implementação | executar `tarefas.md` | deepseek-v4.1-flash | entregue, commit 7e25276 | 0 |
+| 7 | 01-dividir-conta | revisão | revisar a spec implementada | claude-opus-5-6 | em curso | 0 |
 
 ## Decisões do usuário
 
