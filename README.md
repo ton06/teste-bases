@@ -2,7 +2,17 @@
 
 Projeto de teste do time de agentes do [apm-base](https://github.com/ton06/apm-base).
 
-O produto é uma ferramenta de linha de comando, em Python, para dividir a conta do restaurante entre amigos. Ainda não há código: quem o escreve é o time.
+O produto é uma ferramenta de linha de comando, em Python, para dividir a conta do restaurante entre amigos.
+
+## Usar
+
+Informe, nesta ordem, o total da conta sem gorjeta, a gorjeta em porcentagem e o número de pessoas:
+
+```bash
+python3 dividir_conta.py 101,50 10 3
+```
+
+A saída mostra a lista numerada das partes, o valor da gorjeta e o total com gorjeta. Total e gorjeta aceitam vírgula ou ponto como separador decimal.
 
 ## Preparar os agentes
 
