@@ -1,7 +1,7 @@
 # Funcionalidade 001: Dividir a conta do restaurante
 
 - Repositório canônico: teste-bases
-- Status: em definição
+- Status: em andamento
 - Criada em: 2026-12-24
 
 ## Problema
@@ -41,5 +41,10 @@ Mensuráveis e sem tecnologia.
 
 | Spec | Repositório | Status | Depende de | Link |
 | --- | --- | --- | --- | --- |
+| 01-dividir-conta (H1, H2, H3, H4) | teste-bases | pendente | | |
 
-_A preencher com `dividir-em-specs`._
+A spec 01 cobre C1 a C4 e precisa trazer por inteiro estas decisões de `sabatina.md`:
+
+- P2: as primeiras pessoas da lista pagam 1 centavo a mais, até a soma fechar.
+- P5: gorjeta sem teto, aceita a partir de zero.
+- P7: gorjeta arredondada para o centavo mais próximo, com meio centavo para cima; porcentagens com casas decimais, como 12,5, são aceitas.
