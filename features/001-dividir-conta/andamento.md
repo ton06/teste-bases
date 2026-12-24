@@ -2,8 +2,8 @@
 
 - Paradas: só nas decisões
 - Agentes ao mesmo tempo: 1
-- Situação: em andamento
-- Próximo passo: implementação abre o PR para `main` e fecha a spec; depois, autorização do merge pelo usuário
+- Situação: esperando o usuário: retomar as correções da descrição do PR 1, depois da interrupção, e autorizar o merge
+- Próximo passo: com a resposta, implementação corrige a descrição do PR 1 (origem de P10, limite da saída interrompida e links); condução faz o merge, se autorizado
 
 ## Tarefas
 
@@ -20,7 +20,7 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
 | 7 | 01-dividir-conta | revisão | revisar a spec implementada | claude-opus-5-6 | relatório entregue, sem commit | 0 |
 | 8 | 01-dividir-conta | implementação | acrescentar dois testes de R15 | deepseek-v4.1-flash | entregue, commit 720abbf | 0 |
 | 9 | 01-dividir-conta | revisão | revisar a spec implementada | claude-opus-5-6 | aprovada em b5a8f81, relatório sem commit | 0 |
-| 10 | 01-dividir-conta | implementação | abrir o PR e fechar a spec | deepseek-v4.1-flash | em curso | 0 |
+| 10 | 01-dividir-conta | implementação | abrir o PR e fechar a spec | deepseek-v4.1-flash | PR 1 aberto e spec fechada, commits c70123d e 8b6d450; interrompida antes de corrigir a descrição | 0 |
 
 ## Decisões do usuário
 
