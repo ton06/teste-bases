@@ -2,8 +2,8 @@
 
 - Paradas: só nas decisões
 - Agentes ao mesmo tempo: 1
-- Situação: em andamento
-- Próximo passo: produto registra as respostas em `sabatina.md` e escreve `funcionalidade.md`; depois, aprovação do usuário
+- Situação: esperando o usuário: aprovação de `funcionalidade.md`
+- Próximo passo: com a aprovação, arquitetura divide a funcionalidade em specs, considerando também as decisões P2, P5 e P7, que estão por inteiro só em `sabatina.md`
 
 ## Tarefas
 
@@ -12,7 +12,7 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
 | Nº | Spec | Papel | Tarefa | Modelo | Resultado | Devoluções |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | — | produto | rodada 1 da sabatina | glm-5.3 | entregue, `sabatina.md`, commit 22161ac | 0 |
-| 2 | — | produto | registrar as respostas e escrever `funcionalidade.md` | glm-5.3 | em curso | 0 |
+| 2 | — | produto | registrar as respostas e escrever `funcionalidade.md` | glm-5.3 | entregue, `sabatina.md` e `funcionalidade.md`, commit 467faaf | 0 |
 
 ## Decisões do usuário
 
