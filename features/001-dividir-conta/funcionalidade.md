@@ -41,7 +41,7 @@ Mensuráveis e sem tecnologia.
 
 | Spec | Repositório | Status | Depende de | Link |
 | --- | --- | --- | --- | --- |
-| 01-dividir-conta (H1, H2, H3, H4) | teste-bases | pendente | | |
+| 01-dividir-conta (H1, H2, H3, H4) | teste-bases | em andamento | | [spec](specs/01-dividir-conta/spec.md) |
 
 A spec 01 cobre C1 a C4 e precisa trazer por inteiro estas decisões de `sabatina.md`:
 
