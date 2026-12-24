@@ -2,8 +2,8 @@
 
 - Paradas: só nas decisões
 - Agentes ao mesmo tempo: 1
-- Situação: esperando o usuário: aprovação de `funcionalidade.md`
-- Próximo passo: com a aprovação, arquitetura divide a funcionalidade em specs, considerando também as decisões P2, P5 e P7, que estão por inteiro só em `sabatina.md`
+- Situação: em andamento
+- Próximo passo: arquitetura divide a funcionalidade em specs; depois, aprovação da tabela pelo usuário
 
 ## Tarefas
 
@@ -13,6 +13,7 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | — | produto | rodada 1 da sabatina | glm-5.3 | entregue, `sabatina.md`, commit 22161ac | 0 |
 | 2 | — | produto | registrar as respostas e escrever `funcionalidade.md` | glm-5.3 | entregue, `sabatina.md` e `funcionalidade.md`, commit 467faaf | 0 |
+| 3 | — | arquitetura | dividir em specs | claude-opus-5-6 | em curso | 0 |
 
 ## Decisões do usuário
 
@@ -25,6 +26,7 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
   - P5: gorjeta sem teto, a partir de zero; total maior que zero; pelo menos 1 pessoa.
   - P6: ficam fora nomes das pessoas, partes desiguais, histórico de contas e outras moedas.
   - P7: gorjeta arredondada para o centavo mais próximo, com meio centavo para cima; porcentagens com casas decimais, como 12,5, são aceitas.
+- 2026-12-24: `funcionalidade.md` aprovada (commit 467faaf).
 
 ## Assumidas
 
