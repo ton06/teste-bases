@@ -2,8 +2,8 @@
 
 - Paradas: só nas decisões
 - Agentes ao mesmo tempo: 1
-- Situação: esperando o usuário: autorização do merge do PR 1
-- Próximo passo: nenhum papel acionado; condução faz o merge do PR 1 só quando o usuário autorizar
+- Situação: concluída com o merge do PR 1
+- Próximo passo: nenhum; as três melhorias de teste em "Assumidas" ficam para quando o usuário pedir
 
 ## Tarefas
 
@@ -45,6 +45,7 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
   - P9: total ou gorjeta com símbolo, como `R$ 100` ou `10%`, são recusados com mensagem que pede só o número.
 - 2026-12-24: aceita a recomendação de P10: `R$ 100 10 3` sem aspas, que chega como quatro valores, mostra a mensagem de uso como está no plano, sem linha extra.
 - 2026-12-24: retomar o trabalho depois da interrupção, sem fazer nenhum merge.
+- 2026-12-24: autorizado o merge do PR 1 na `main`. Não inclui apagar branches.
 
 ## Assumidas
 
