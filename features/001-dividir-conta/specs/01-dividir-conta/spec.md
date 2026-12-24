@@ -81,7 +81,7 @@ Cada entrada aparece como total / gorjeta / pessoas.
 - **A6** (R2, abaixo de meio centavo): Dado 0,04 / 10 / 1, quando pede a divisão, então a gorjeta é R$ 0,00 e o total com gorjeta é R$ 0,04.
 - **A7** (R3, R4, mais pessoas que centavos): Dado 0,02 / 0 / 3, quando pede a divisão, então as partes são R$ 0,01, R$ 0,01 e R$ 0,00.
 - **A8** (R3, R4): Dado uma faixa de totais, gorjetas e números de pessoas, com e sem sobra de centavos, quando cada combinação é dividida, então há uma parte por pessoa, a soma é igual ao total com gorjeta, a diferença entre a maior e a menor é de no máximo 1 centavo e nenhuma parte é maior que a anterior.
-- **A9** (R6): Dado 1234,56 / 0 / 1, quando pede a divisão, então a parte aparece como `R$ 1234,56`. [EM ABERTO: P8]
+- **A9** (R6): Dado 1234,56 / 0 / 1, quando pede a divisão, então a parte aparece como `R$ 1234,56`. Depende de P8.
 
 ### Entrada aceita
 
@@ -101,7 +101,7 @@ Em todos, a pessoa vê a mensagem da situação, nenhuma divisão aparece e a ex
 - **A18** (R13, R15): Dado total 100, gorjeta 10 e cada um destes números de pessoas: vazio, `abc`, `0`, `-1`, `2,5` e `3,0`, quando pede a divisão, então vê a mensagem de R13.
 - **A19** (R14, R15): Dado nenhum valor, dois valores ou quatro valores, quando chama a ferramenta, então vê como usar, com um exemplo.
 - **A20** (R15): Dado `abc` / -5 / 0, quando pede a divisão, então vê só a mensagem de R9.
-- **A21** (R9, R11, R15): Dado o total `R$ 100` ou a gorjeta `10%`, com os outros valores válidos, quando pede a divisão, então vê a mensagem de R9 ou de R11, respectivamente. [EM ABERTO: P9]
+- **A21** (R9, R11, R15): Dado o total `R$ 100` ou a gorjeta `10%`, com os outros valores válidos, quando pede a divisão, então vê a mensagem de R9 ou de R11, respectivamente. Depende de P9.
 
 ## Dependências externas
 
