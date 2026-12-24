@@ -1,11 +1,18 @@
 # Sabatina: dividir a conta do restaurante
 
 - Data de início: 2026-12-24
-- Status: em andamento
+- Status: concluída
+- Data de conclusão: 2026-12-24
 
 ## Decisões
 
-(nenhuma fechada ainda)
+- P1: o total informado não inclui a gorjeta; a ferramenta soma a gorjeta por cima e divide o resultado.
+- P2: quando a divisão não fecha em centavos exatos, as primeiras pessoas da lista pagam 1 centavo a mais, até a soma fechar.
+- P3: a saída mostra a parte de cada pessoa em lista numerada, o valor da gorjeta e o total com gorjeta.
+- P4: os valores são exibidos no formato `R$ 33,67`: "R$", vírgula e duas casas decimais.
+- P5: gorjeta sem teto, aceita a partir de zero; entra como entrada inválida: total igual ou menor que zero, gorjeta negativa, menos de 1 pessoa.
+- P6: ficam fora desta versão: nomes das pessoas na saída, partes desiguais, histórico de contas e moedas que não o real.
+- P7: a gorjeta é arredondada para o centavo mais próximo, com meio centavo para cima; porcentagens com casas decimais, como 12,5, são aceitas.
 
 ## Rodada 1
 
@@ -18,7 +25,7 @@ Opções:
 
 ➡ Recomendação: a. "Informo o total, a gorjeta em porcentagem e o número de pessoas" lê naturalmente como gorjeta acrescentada por cima do valor da conta; se ela já estivesse embutida, a porcentagem seria redundante para o cálculo.
 
-**Resposta:**
+**Resposta:** Sim, em 2026-12-24 — aceita a recomendação, opção (a).
 
 ---
 
@@ -32,7 +39,7 @@ Opções:
 
 ➡ Recomendação: a. Espalha a diferença no menor número de pessoas, sempre a mesma regra, e a lista fica previsível.
 
-**Resposta:**
+**Resposta:** Sim, em 2026-12-24 — aceita a recomendação, opção (a).
 
 ---
 
@@ -45,7 +52,7 @@ Opções:
 
 ➡ Recomendação: b. O pedido inclui conferir que a soma das partes fecha; ver gorjeta e total com gorjeta permite a conferência na mesma saída. A lista numerada vale também quando todos pagam igual, para existir um único comportamento.
 
-**Resposta:**
+**Resposta:** Sim, em 2026-12-24 — aceita a recomendação, opção (b).
 
 ---
 
@@ -59,7 +66,7 @@ Opções:
 
 ➡ Recomendação: a. Em português, "R$" e vírgula evitam leitura errada de valor; duas casas cobrem centavos.
 
-**Resposta:**
+**Resposta:** Sim, em 2026-12-24 — aceita a recomendação, opção (a).
 
 ---
 
@@ -71,9 +78,9 @@ Opções:
 - b) rejeitar acima de 100%;
 - c) outro teto que você definir.
 
-➡ Recomendação: a. A ferramenta não julga a gorjeta, e um erro de digitação aparece no total com gorjeta exibido. Negativos, zero e vazios seguem como entrada inválida: total maior que zero, gorjeta maior ou igual a zero, número de pessoas maior ou igual a 1.
+➡ Recomendação: a. A ferramenta não julga a gorjeta, e um erro de digitação aparece no total com gorjeta exibido. Negativos e vazios seguem como entrada inválida: total maior que zero, gorjeta maior ou igual a zero, número de pessoas maior ou igual a 1.
 
-**Resposta:**
+**Resposta:** Sim, em 2026-12-24 — aceita a recomendação, opção (a).
 
 ---
 
@@ -86,4 +93,24 @@ Opções:
 
 ➡ Recomendação: a. O pedido é a divisão igual de uma conta em reais; o resto vira funcionalidade própria, com sabatina própria.
 
-**Resposta:**
+**Resposta:** Sim, em 2026-12-24 — aceita a recomendação, opção (a).
+
+---
+
+❓ **P7** - **Arredondamento da gorjeta**: como arredondar a gorjeta quando ela não dá centavos exatos? Exemplo: 12,5% de R$ 33,33 dá R$ 4,16625.
+
+_Pergunta acrescentada pela condução antes das respostas da rodada 1._
+
+Opções:
+
+- a) para o centavo mais próximo, com meio centavo para cima (R$ 4,17), aceitando porcentagens como 12,5;
+- b) sempre para baixo (R$ 4,16), também aceitando porcentagens como 12,5;
+- c) só porcentagens inteiras, definindo também o arredondamento.
+
+➡ Recomendação: a. É o arredondamento usual de dinheiro em reais e a sobra máxima é de meio centavo por conta, não penalizando nem garçom nem cliente; porcentagens com casas decimais existem (12,5%) e proibi-las criaria uma regra a mais para o usuário decorar.
+
+**Resposta:** Sim, em 2026-12-24 — aceita a recomendação, opção (a).
+
+---
+
+Encerrada em 2026-12-24: o usuário aceitou todas as recomendações da rodada e não restou pergunta em aberto. As decisões vão para `funcionalidade.md`.
