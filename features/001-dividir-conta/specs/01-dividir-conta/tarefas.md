@@ -38,6 +38,8 @@ Todo teste desta parte confere a mensagem exata na saída de erro, a saída padr
 - [x] T18 (R14, R15) Implementação: conferir a quantidade de argumentos — `dividir_conta.py`
 - [x] T19 (R9, R11, R15, A21) Teste: total `R$ 100` e gorjeta `10%` são recusados — `test_dividir_conta.py`
 - [x] T20 (R9, R11) Implementação: ajustar a leitura, só se T19 falhar — `dividir_conta.py`
+- [x] T23 (R12, R15) Teste: 100 / -5 / 0 mostra só a mensagem de R12, porque a gorjeta é checada antes do número de pessoas — `test_dividir_conta.py`
+- [x] T24 (R15) Teste: execução como comando com entrada recusada retorna 2, mostra a mensagem na saída de erro e não escreve na saída padrão — `test_dividir_conta.py`
 
 ## Fechamento
 

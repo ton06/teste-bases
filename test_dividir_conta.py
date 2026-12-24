@@ -230,6 +230,26 @@ class TestRecusaGorjeta(unittest.TestCase):
                     MSG_GORJETA_NEGATIVA.format(valor=valor),
                 )
 
+    def test_r15_gorjeta_checada_antes_do_numero_de_pessoas(self):
+        self.assert_recusa(
+            ["100", "-5", "0"],
+            MSG_GORJETA_NEGATIVA.format(valor="-5"),
+        )
+
+    def test_r15_entrada_recusada_como_comando(self):
+        script = Path(__file__).with_name("dividir_conta.py")
+        resultado = subprocess.run(
+            [sys.executable, str(script), "100", "-5", "0"],
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(resultado.returncode, 2)
+        self.assertEqual(resultado.stdout, "")
+        self.assertEqual(
+            resultado.stderr,
+            MSG_GORJETA_NEGATIVA.format(valor="-5"),
+        )
+
 
 MSG_PESSOAS = (
     'Número de pessoas inválido: "{valor}". '
