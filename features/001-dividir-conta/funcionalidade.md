@@ -1,7 +1,7 @@
 # Funcionalidade 001: Dividir a conta do restaurante
 
 - Repositório canônico: teste-bases
-- Status: em andamento
+- Status: concluída
 - Criada em: 2026-12-24
 
 ## Problema
@@ -41,7 +41,7 @@ Mensuráveis e sem tecnologia.
 
 | Spec | Repositório | Status | Depende de | Link |
 | --- | --- | --- | --- | --- |
-| 01-dividir-conta (H1, H2, H3, H4) | teste-bases | em andamento | | [spec](specs/01-dividir-conta/spec.md) |
+| 01-dividir-conta (H1, H2, H3, H4) | teste-bases | pronta | | [PR #1](https://github.com/ton06/teste-bases/pull/1) |
 
 A spec 01 cobre C1 a C4 e precisa trazer por inteiro estas decisões de `sabatina.md`:
 
