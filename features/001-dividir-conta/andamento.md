@@ -3,7 +3,7 @@
 - Paradas: só nas decisões
 - Agentes ao mesmo tempo: 1
 - Situação: em andamento
-- Próximo passo: revisão de 01-dividir-conta em contexto novo
+- Próximo passo: implementação acrescenta dois testes de R15; depois, revisão em contexto novo e PR
 
 ## Tarefas
 
@@ -17,7 +17,8 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
 | 4 | 01-dividir-conta | arquitetura | escrever `spec.md`, `plan.md` e `tarefas.md` | claude-opus-5-6 | entregue, `specs/01-dividir-conta/`, commits ad60d33 e 9e78963 | 0 |
 | 5 | 01-dividir-conta | arquitetura | registrar P8 e P9 e fechar a spec | claude-opus-5-6 | entregue, `specs/01-dividir-conta/`, commit 54ab0c2 | 0 |
 | 6 | 01-dividir-conta | implementação | executar `tarefas.md` | deepseek-v4.1-flash | entregue, commit 7e25276 | 0 |
-| 7 | 01-dividir-conta | revisão | revisar a spec implementada | claude-opus-5-6 | em curso | 0 |
+| 7 | 01-dividir-conta | revisão | revisar a spec implementada | claude-opus-5-6 | relatório entregue, sem commit | 0 |
+| 8 | 01-dividir-conta | implementação | acrescentar dois testes de R15 | deepseek-v4.1-flash | em curso | 0 |
 
 ## Decisões do usuário
 
@@ -45,7 +46,7 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
 
 Recomendações do time adotadas sem resposta do usuário.
 
-- Nenhuma.
+- Acrescentar dois testes de R15 antes do PR: ordem entre gorjeta e pessoas, e código de saída do comando em uma recusa — motivo: recomendação da revisão, e a constituição pede teste para toda regra; onde está: `test_dividir_conta.py`.
 
 ## Não verificado
 
