@@ -3,7 +3,7 @@
 - Paradas: só nas decisões
 - Agentes ao mesmo tempo: 1
 - Situação: em andamento
-- Próximo passo: revisão de 01-dividir-conta em contexto novo; depois, PR
+- Próximo passo: implementação abre o PR para `main` e fecha a spec; depois, autorização do merge pelo usuário
 
 ## Tarefas
 
@@ -19,7 +19,8 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
 | 6 | 01-dividir-conta | implementação | executar `tarefas.md` | deepseek-v4.1-flash | entregue, commit 7e25276 | 0 |
 | 7 | 01-dividir-conta | revisão | revisar a spec implementada | claude-opus-5-6 | relatório entregue, sem commit | 0 |
 | 8 | 01-dividir-conta | implementação | acrescentar dois testes de R15 | deepseek-v4.1-flash | entregue, commit 720abbf | 0 |
-| 9 | 01-dividir-conta | revisão | revisar a spec implementada | claude-opus-5-6 | em curso | 0 |
+| 9 | 01-dividir-conta | revisão | revisar a spec implementada | claude-opus-5-6 | aprovada em b5a8f81, relatório sem commit | 0 |
+| 10 | 01-dividir-conta | implementação | abrir o PR e fechar a spec | deepseek-v4.1-flash | em curso | 0 |
 
 ## Decisões do usuário
 
@@ -48,7 +49,11 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
 Recomendações do time adotadas sem resposta do usuário.
 
 - Acrescentar dois testes de R15 antes do PR: ordem entre gorjeta e pessoas, e código de saída do comando em uma recusa — motivo: recomendação da revisão, e a constituição pede teste para toda regra; onde está: `test_dividir_conta.py`.
+- Abrir o PR sem três melhorias só de teste, sugeridas pela segunda revisão, que não bloqueiam: gorjeta com mais de três casas; algarismos de outros alfabetos; teste de recusa como comando em terminal sem UTF-8 — motivo: a revisão aprovou sem elas, e cada rodada pede nova revisão; onde está: `test_dividir_conta.py`.
 
 ## Não verificado
 
-- Nada a registrar até aqui.
+- Windows e macOS: ninguém rodou. Para conferir, rodar `python3 -m unittest` neles.
+- Entradas gigantes: um total com 5000 algarismos termina em erro do Python, e bilhões de pessoas podem esgotar a memória. Risco aceito no plano.
+- Saída interrompida, como `| head -1` em lista longa: mostra um erro do Python. A spec não trata disso.
+- Testes escritos antes do código: não dá para confirmar pelo histórico, porque chegaram no mesmo commit.
