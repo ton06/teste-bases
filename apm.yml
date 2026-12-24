@@ -1,0 +1,12 @@
+name: teste-bases
+version: 0.1.0
+description: Divisão da conta do restaurante, feita pelo time de agentes do apm-base
+targets:
+  - claude
+  - opencode
+dependencies:
+  apm:
+    - ton06/apm-base#main
+  mcp: []
+includes: auto
+scripts: {}

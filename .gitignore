@@ -1,0 +1,15 @@
+# Dependências e arquivos implantados pelo APM: regenerados, não versionar
+apm_modules/
+/.agents/
+/.claude/
+/.opencode/
+/.github/agents/
+/.github/instructions/
+/.github/prompts/
+/AGENTS.md
+/CLAUDE.md
+/.gitattributes
+
+/.worktrees/
+__pycache__/
+.env
