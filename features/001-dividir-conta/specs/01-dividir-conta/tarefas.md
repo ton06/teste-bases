@@ -44,4 +44,4 @@ Todo teste desta parte confere a mensagem exata na saída de erro, a saída padr
 ## Fechamento
 
 - [x] T21 [P] (R1) Documentar o uso e remover "Ainda não há código" — `README.md`
-- [ ] T22 Rodar `python3 -m unittest` e os demais portões da constituição: revisão por quem não implementou; nenhum segredo, endereço interno ou dado pessoal no git
+- [x] T22 Rodar `python3 -m unittest` e os demais portões da constituição: revisão por quem não implementou; nenhum segredo, endereço interno ou dado pessoal no git
