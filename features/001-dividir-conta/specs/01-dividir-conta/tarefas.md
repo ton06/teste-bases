@@ -16,7 +16,7 @@ Formato: `- [ ] T01 [P] (R1, A1) descrição — caminho/do/arquivo`.
 
 - [ ] T05 (R1, R5, R6, A1, A2) Teste: `main` mostra a saída exata, com retorno 0 e saída de erro vazia; A1 também roda o script como comando — `test_dividir_conta.py`
 - [ ] T06 (R1, R5, R6) Implementação: `main`, formatação dos valores e chamada por linha de comando — `dividir_conta.py`
-- [ ] T07 (R6, A9) Teste: valor a partir de mil reais; aguarda a resposta de P8 — `test_dividir_conta.py`
+- [ ] T07 (R6, A9) Teste: valor a partir de mil reais aparece sem separador de milhar — `test_dividir_conta.py`
 - [ ] T08 (R6) Implementação: ajustar a formatação, só se T07 falhar — `dividir_conta.py`
 
 ## Comportamento: ler os números
@@ -36,7 +36,7 @@ Todo teste desta parte confere a mensagem exata na saída de erro, a saída padr
 - [ ] T16 (R13, R15) Implementação: validação do número de pessoas — `dividir_conta.py`
 - [ ] T17 (R14, R15, A19) Teste: zero, dois e quatro argumentos mostram o uso — `test_dividir_conta.py`
 - [ ] T18 (R14, R15) Implementação: conferir a quantidade de argumentos — `dividir_conta.py`
-- [ ] T19 (R9, R11, R15, A21) Teste: `R$ 100` e `10%`; aguarda a resposta de P9 — `test_dividir_conta.py`
+- [ ] T19 (R9, R11, R15, A21) Teste: total `R$ 100` e gorjeta `10%` são recusados — `test_dividir_conta.py`
 - [ ] T20 (R9, R11) Implementação: ajustar a leitura, só se T19 falhar — `dividir_conta.py`
 
 ## Fechamento

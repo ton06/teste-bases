@@ -17,8 +17,10 @@ Valem P1 a P7 de [sabatina.md da funcionalidade](../../sabatina.md) e estas, res
 - **D2**: total e gorjeta aceitam vírgula ou ponto como separador decimal (101,50 ou 101.50).
 - **D3**: separador de milhar no total, como 1.234, é recusado com mensagem; o usuário digita 1234.
 - **D4**: total com mais de duas casas decimais, como 101,505, é recusado com mensagem, sem arredondar.
+- **P8**: valores a partir de mil reais aparecem sem separador de milhar, como `R$ 1234,56`.
+- **P9**: total ou gorjeta com símbolo, como `R$ 100` ou `10%`, são recusados com mensagem que pede só o número.
 
-Aguardam resposta: P8 e P9, em [sabatina.md desta spec](sabatina.md).
+P8 e P9 estão em [sabatina.md desta spec](sabatina.md).
 
 ## Requisitos
 
@@ -32,15 +34,15 @@ Aguardam resposta: P8 e P9, em [sabatina.md desta spec](sabatina.md).
 ### Saída
 
 - **R5**: o sistema deve mostrar, nesta ordem, a lista das partes numerada a partir de 1, o valor da gorjeta e o total com gorjeta, inclusive quando as partes são iguais ou a gorjeta é zero.
-- **R6**: o sistema deve mostrar todo valor com "R$", espaço, vírgula e duas casas decimais, como `R$ 33,67`, sem separador de milhar. [EM ABERTO: P8, valores a partir de mil sem separador de milhar? Recomendação: sim, `R$ 1234,56`]
+- **R6**: o sistema deve mostrar todo valor com "R$", espaço, vírgula, duas casas decimais e sem separador de milhar, como `R$ 33,67` e `R$ 1234,56`.
 
 ### Entrada
 
 - **R7**: o sistema deve aceitar vírgula ou ponto como separador decimal no total e na gorjeta, com o mesmo resultado.
 - **R8**: o sistema deve aceitar gorjeta a partir de zero, sem teto e com qualquer quantidade de casas decimais.
-- **R9**: o sistema deve recusar total que não seja um número escrito só com algarismos e, se houver centavos, um separador seguido de uma ou duas casas. Isso inclui valor vazio, separador de milhar, mais de duas casas e símbolos. [EM ABERTO: P9, recusar `R$ 100` e `10%`? Vale para R9 e R11. Recomendação: sim, com mensagem]
+- **R9**: o sistema deve recusar total que não seja um número escrito só com algarismos e, se houver centavos, um separador seguido de uma ou duas casas. Isso inclui valor vazio, separador de milhar, mais de duas casas e símbolos, como `R$ 100`.
 - **R10**: o sistema deve recusar total igual ou menor que zero.
-- **R11**: o sistema deve recusar gorjeta vazia ou que não seja um número escrito só com algarismos e, se houver casas decimais, um separador.
+- **R11**: o sistema deve recusar gorjeta vazia ou que não seja um número escrito só com algarismos e, se houver casas decimais, um separador. Isso inclui símbolos, como `10%`.
 - **R12**: o sistema deve recusar gorjeta negativa.
 - **R13**: o sistema deve recusar número de pessoas vazio, não inteiro ou menor que 1.
 - **R14**: quando a quantidade de valores informados não é três, o sistema deve mostrar como usar a ferramenta, com um exemplo.
@@ -81,7 +83,7 @@ Cada entrada aparece como total / gorjeta / pessoas.
 - **A6** (R2, abaixo de meio centavo): Dado 0,04 / 10 / 1, quando pede a divisão, então a gorjeta é R$ 0,00 e o total com gorjeta é R$ 0,04.
 - **A7** (R3, R4, mais pessoas que centavos): Dado 0,02 / 0 / 3, quando pede a divisão, então as partes são R$ 0,01, R$ 0,01 e R$ 0,00.
 - **A8** (R3, R4): Dado uma faixa de totais, gorjetas e números de pessoas, com e sem sobra de centavos, quando cada combinação é dividida, então há uma parte por pessoa, a soma é igual ao total com gorjeta, a diferença entre a maior e a menor é de no máximo 1 centavo e nenhuma parte é maior que a anterior.
-- **A9** (R6): Dado 1234,56 / 0 / 1, quando pede a divisão, então a parte aparece como `R$ 1234,56`. Depende de P8.
+- **A9** (R6): Dado 1234,56 / 0 / 1, quando pede a divisão, então a parte aparece como `R$ 1234,56`.
 
 ### Entrada aceita
 
@@ -101,7 +103,7 @@ Em todos, a pessoa vê a mensagem da situação, nenhuma divisão aparece e a ex
 - **A18** (R13, R15): Dado total 100, gorjeta 10 e cada um destes números de pessoas: vazio, `abc`, `0`, `-1`, `2,5` e `3,0`, quando pede a divisão, então vê a mensagem de R13.
 - **A19** (R14, R15): Dado nenhum valor, dois valores ou quatro valores, quando chama a ferramenta, então vê como usar, com um exemplo.
 - **A20** (R15): Dado `abc` / -5 / 0, quando pede a divisão, então vê só a mensagem de R9.
-- **A21** (R9, R11, R15): Dado o total `R$ 100` ou a gorjeta `10%`, com os outros valores válidos, quando pede a divisão, então vê a mensagem de R9 ou de R11, respectivamente. Depende de P9.
+- **A21** (R9, R11, R15): Dado o total `R$ 100` ou a gorjeta `10%`, com os outros valores válidos, quando pede a divisão, então vê a mensagem de R9 ou de R11, respectivamente.
 
 ## Dependências externas
 

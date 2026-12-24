@@ -66,6 +66,5 @@ Nenhum: a spec não consome nem expõe interface para outro repositório.
 
 ## Riscos
 
-- P8 e P9 sem resposta: afetam só a formatação do milhar e a leitura de símbolos. As tarefas que dependem delas estão marcadas; as demais podem seguir.
 - Entrada absurda: um número de pessoas na casa dos bilhões pode esgotar a memória, e números com mais de 4300 algarismos param com erro do Python. Aceito sem limite, porque o usuário não pediu teto e o caso não ocorre em uma mesa de restaurante.
 - No terminal, `R$ 100` sem aspas chega como dois argumentos e cai na mensagem de uso, não na de R9. O teste de A21 passa o valor como um argumento só.
