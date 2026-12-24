@@ -2,8 +2,8 @@
 
 - Paradas: só nas decisões
 - Agentes ao mesmo tempo: 1
-- Situação: esperando o usuário: respostas da rodada 1 da sabatina (P1 a P6) e da P7, acrescentada pela condução
-- Próximo passo: produto registra as respostas na sabatina, com a P7, e escreve `funcionalidade.md`
+- Situação: em andamento
+- Próximo passo: produto registra as respostas em `sabatina.md` e escreve `funcionalidade.md`; depois, aprovação do usuário
 
 ## Tarefas
 
@@ -12,15 +12,19 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
 | Nº | Spec | Papel | Tarefa | Modelo | Resultado | Devoluções |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | — | produto | rodada 1 da sabatina | glm-5.3 | entregue, `sabatina.md`, commit 22161ac | 0 |
+| 2 | — | produto | registrar as respostas e escrever `funcionalidade.md` | glm-5.3 | em curso | 0 |
 
 ## Decisões do usuário
 
 - 2026-12-24: paradas só nas decisões e um agente por vez.
-
-## Perguntas em aberto
-
-- P1 a P6: em `sabatina.md`.
-- P7, arredondamento da gorjeta: quando a porcentagem não dá centavos exatos, arredondar para o centavo mais próximo (meio centavo para cima) ou sempre para baixo? Recomendação: o mais próximo. Inclui aceitar porcentagem com casas decimais, como 12,5.
+- 2026-12-24: aceitas todas as recomendações, P1 a P7:
+  - P1: o total informado não inclui a gorjeta, que é somada por cima.
+  - P2: as primeiras pessoas da lista pagam 1 centavo a mais, até a soma fechar.
+  - P3: a saída mostra a parte de cada pessoa em lista numerada, o valor da gorjeta e o total com gorjeta.
+  - P4: valores no formato `R$ 33,67`.
+  - P5: gorjeta sem teto, a partir de zero; total maior que zero; pelo menos 1 pessoa.
+  - P6: ficam fora nomes das pessoas, partes desiguais, histórico de contas e outras moedas.
+  - P7: gorjeta arredondada para o centavo mais próximo, com meio centavo para cima; porcentagens com casas decimais, como 12,5, são aceitas.
 
 ## Assumidas
 
