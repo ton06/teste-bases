@@ -2,8 +2,8 @@
 
 - Paradas: só nas decisões
 - Agentes ao mesmo tempo: 1
-- Situação: em andamento
-- Próximo passo: arquitetura escreve a spec e o plano de 01-dividir-conta; depois, implementação, se não houver decisão em aberto
+- Situação: esperando o usuário: respostas de P8 e P9, em `specs/01-dividir-conta/sabatina.md`
+- Próximo passo: com as respostas, arquitetura registra P8 e P9 e tira as marcações em aberto da spec; depois, implementação
 
 ## Tarefas
 
@@ -14,7 +14,7 @@ Uma linha por acionamento, na ordem. Em `Resultado`, só o fato e o commit, porq
 | 1 | — | produto | rodada 1 da sabatina | glm-5.3 | entregue, `sabatina.md`, commit 22161ac | 0 |
 | 2 | — | produto | registrar as respostas e escrever `funcionalidade.md` | glm-5.3 | entregue, `sabatina.md` e `funcionalidade.md`, commit 467faaf | 0 |
 | 3 | — | arquitetura | dividir em specs | claude-opus-5-6 | entregue, índice em `funcionalidade.md`, commit 7d35db0 | 0 |
-| 4 | 01-dividir-conta | arquitetura | escrever `spec.md`, `plan.md` e `tarefas.md` | claude-opus-5-6 | em curso | 0 |
+| 4 | 01-dividir-conta | arquitetura | escrever `spec.md`, `plan.md` e `tarefas.md` | claude-opus-5-6 | entregue, `specs/01-dividir-conta/`, commits ad60d33 e 9e78963 | 0 |
 
 ## Decisões do usuário
 
